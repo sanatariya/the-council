@@ -1,0 +1,8 @@
+{
+  "name": "llm-council",
+  "description": "Run decisions through five independent AI advisors who peer-review each other before a chairman synthesizes a final verdict. Trigger with: 'council this', 'run the council', 'pressure-test this', 'war room this'.",
+  "author": {
+    "name": "Ole Lehmann",
+    "url": "https://github.com/aiwithremy/claude-skills-llm-council"
+  }
+}

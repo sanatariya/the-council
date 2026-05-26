@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "the-council",
+  "description": "Custom Claude Code skills: LLM Council, Playwright automation, n8n workflows, and more.",
+  "owner": {
+    "name": "sanat"
+  },
+  "plugins": [
+    {
+      "name": "llm-council",
+      "description": "Run decisions through five independent AI advisors (Contrarian, First Principles, Expansionist, Outsider, Executor) who peer-review each other before a chairman synthesizes a final verdict. Trigger with: 'council this', 'pressure-test this', 'war room this'.",
+      "author": {
+        "name": "Ole Lehmann",
+        "url": "https://github.com/aiwithremy/claude-skills-llm-council"
+      },
+      "source": "./plugins/llm-council",
+      "category": "productivity"
+    }
+  ]
+}
